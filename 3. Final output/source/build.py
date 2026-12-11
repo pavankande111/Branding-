@@ -27,10 +27,11 @@ h1{font-weight:800;line-height:1.28}
 """
 
 LOGO = '<div class="logo"><img src="logo.jpg"></div>'
+LOGO_CLEAR = '<div class="logo" style="background:none;padding:0"><img src="logo-clear.png" style="mix-blend-mode:normal"></div>'
 def page(n, cls, body, foot=True, dark=False):
     arrow = '<svg viewBox="0 0 64 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h58M48 3l12 9-12 9"/></svg>'
     f = f'<div class="foot"><span>enermaxsolar.site</span>' + (f'<span class="swipe">पुढे स्वाइप करा {arrow}</span>' if n < 5 else '<span>नाशिक • महाराष्ट्र</span>') + '</div>' if foot else ''
-    html = f'<!DOCTYPE html><html lang="mr"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{cls}">{LOGO}<div class="pg">0{n}/05</div>{body}{f}</body></html>'
+    html = f'<!DOCTYPE html><html lang="mr"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{cls}">{LOGO_CLEAR if cls=='light' else LOGO}<div class="pg">0{n}/05</div>{body}{f}</body></html>'
     (D / f'slide{n}.html').write_text(html, encoding='utf-8')
 
 SUN = '''<svg viewBox="-200 -200 400 400" style="position:absolute;right:-300px;top:100px;width:680px;opacity:.85">
