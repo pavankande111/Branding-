@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="mr"><head><meta charset="utf-8"><style>@font-face{font-family:Poppins;font-weight:800;src:url(fonts/poppins-devanagari-700-normal.woff2);unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}@font-face{font-family:Poppins;font-weight:800;src:url(fonts/poppins-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-devanagari-600-normal.woff2);unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-devanagari-600-normal.woff2);unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+:root{--red:#E03A2F;--ink:#14171C;--paper:#F4F1EC;--amber:#FFB400}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:Poppins,sans-serif;position:relative;overflow:hidden}
+.dark{background:radial-gradient(ellipse at 85% 10%,#2a2320 0%,var(--ink) 55%);color:#fff}
+.light{background:var(--paper);color:var(--ink)}
+.red{background:linear-gradient(160deg,#E8453A,#B82A21);color:#fff}
+.logo{position:absolute;left:64px;top:56px;height:96px;background:#F4F1EC;border-radius:20px;padding:6px 14px;display:flex;align-items:center}
+.logo img{height:80px;mix-blend-mode:multiply}
+.logo.clear{background:none;padding:0}.logo.clear img{mix-blend-mode:normal}
+.pg{position:absolute;right:64px;top:80px;font:600 28px Poppins;opacity:.6;letter-spacing:2px}
+.foot{position:absolute;left:64px;right:64px;bottom:52px;display:flex;justify-content:space-between;align-items:center;font:600 26px Poppins;opacity:.85}
+.swipe{display:flex;align-items:center;gap:14px;font:700 30px Poppins}.swipe svg{width:64px}
+h1{font-weight:800;line-height:1.28}
+.a{color:var(--amber)}.r{color:var(--red)}
+.rule{width:96px;height:8px;background:var(--red);border-radius:4px}
+.chip{display:inline-block;background:var(--red);color:#fff;padding:8px 28px;border-radius:40px;font:700 30px Poppins}
+.lbl{font:700 28px Poppins;letter-spacing:1px;color:var(--red);text-transform:uppercase}
+.dark .lbl{color:var(--amber)}
+.wrap{position:absolute;left:64px;right:64px}
+.card{border-radius:32px;padding:36px 40px}
+.light .card{background:#fff;box-shadow:0 14px 40px rgba(20,23,28,.08)}
+.dark .card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.10)}
+.q{font:800 48px/1.3 Poppins}
+.ans{font:600 33px/1.55 Poppins;opacity:.82;margin-top:14px}
+.note{font:600 24px/1.5 Poppins;opacity:.6}
+</style></head><body class="light"><div class="logo clear"><img src="logo-clear.png"></div><div class="pg">02/05</div><div class="wrap" style="top:225px"><div class="rule"></div><h1 style="font-size:72px;margin:20px 0 40px">उद्योगांसाठी सोलर<br><span class="r">जास्त फायदेशीर का?</span></h1>
+ <div class="card" style="margin-bottom:26px;display:flex;gap:28px;align-items:center"><div style="flex:none;width:110px;height:110px;border-radius:28px;background:var(--red);padding:24px"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="11"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l6 6M44 44l6 6M14 50l6-6M44 20l6-6"/></svg></div><div><div class="q" style="font-size:40px">दिवसा जास्त वापर</div><div class="ans" style="margin-top:6px;font-size:30px">सोलर दिवसा वीज तयार करतो — तेव्हाच कारखान्याचा लोडही जास्त.</div></div></div>
+ <div class="card" style="margin-bottom:26px;display:flex;gap:28px;align-items:center"><div style="flex:none;width:110px;height:110px;border-radius:28px;background:var(--red);padding:24px"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M36 6L14 36h16l-4 22 24-32H34z"/></svg></div><div><div class="q" style="font-size:40px">जास्त वीज दर</div><div class="ans" style="margin-top:6px;font-size:30px">औद्योगिक-व्यावसायिक दर घरगुतीपेक्षा जास्त, म्हणून प्रत्येक युनिटवर जास्त बचत.</div></div></div>
+ <div class="card" style="margin-bottom:26px;display:flex;gap:28px;align-items:center"><div style="flex:none;width:110px;height:110px;border-radius:28px;background:var(--red);padding:24px"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40l10-18h32l10 18zM6 40v14h52V40"/><path d="M24 22l-4 18M40 22l4 18"/></svg></div><div><div class="q" style="font-size:40px">मोठी छतं</div><div class="ans" style="margin-top:6px;font-size:30px">शेड आणि गोदामांची मोठी छतं = मोठी क्षमता.</div></div></div>
+</div><div class="foot"><span>enermaxsolar.site</span><span class="swipe">पुढे स्वाइप करा <svg viewBox="0 0 64 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h58M48 3l12 9-12 9"/></svg></span></div></body></html>
