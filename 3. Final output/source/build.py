@@ -124,7 +124,8 @@ page(5,'red', f'''
  <div style="font:800 62px/1.2 Mukta;margin-top:30px;color:#FFE08A">आजच सोलरकडे वळा.</div>
  <div style="font:700 40px/1.35 Mukta;margin-top:22px;max-width:850px">तुमच्या घरासाठी, सोसायटीसाठी किंवा उद्योगासाठी योग्य सोलर सोल्यूशन जाणून घ्या.</div>
  <div style="display:inline-block;margin-top:46px;background:#fff;color:var(--red);font:800 56px Mukta;padding:16px 56px;border-radius:80px">आजच चौकशी करा →</div>
- <div style="margin-top:56px;background:rgba(20,23,28,.88);border-radius:32px;padding:34px 40px;font:700 36px/1.5 Mukta">
+ <div style="margin-top:44px;background:rgba(20,23,28,.88);border-radius:32px;padding:34px 40px;font:700 36px/1.5 Mukta">
+  <div>📞 <b style="font-family:Poppins;font-weight:600;font-size:34px">9999999999</b></div>
   <div>🌐 <b style="font-family:Poppins;font-weight:600;font-size:34px">enermaxsolar.site</b></div>
   <div>📍 प्लॉट नं. M-76, MIDC अंबड, नाशिक – ४२२०१०</div>
   <div style="color:var(--amber);margin-top:6px">✔ ISO 9001:2015 प्रमाणित • २००४ पासून</div></div>
