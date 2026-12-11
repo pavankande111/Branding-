@@ -117,7 +117,7 @@ page(4,'light', f'''
 </div>''')
 
 # ---- Slide 5: CTA
-page(5,'red', f'''
+page(5,'red', foot=False, body=f'''
 <svg viewBox="-200 -200 400 400" style="position:absolute;right:-160px;top:-120px;width:620px;opacity:.22">{rays.replace('#FFB400','#fff')}<circle r="105" fill="#fff"/></svg>
 <div style="position:absolute;left:64px;top:230px;right:64px">
  <h1 style="font-size:150px">तुमचं छत<br>वाट पाहतंय.</h1>
